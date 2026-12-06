@@ -1,1 +1,1 @@
-{"name":"PROJECT 42","short_name":"PROJECT 42","start_url":"./index.html","display":"standalone","background_color":"#101319","theme_color":"#101319","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{"name":"PROJECT 42 RC 1","short_name":"P42 RC 1","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#101319","theme_color":"#101319","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
